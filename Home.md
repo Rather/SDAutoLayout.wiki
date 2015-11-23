@@ -1,14 +1,14 @@
 
-☆☆ SDAutoLayout 视频教程：http://www.letv.com/ptv/vplay/24038772.html ☆☆
+## ☆☆ SDAutoLayout 视频教程：http://www.letv.com/ptv/vplay/24038772.html ☆☆
 
 ☆新增：cell高度自适应 + label文字自适应☆
->>>>> tableview cell 自动高度设置只需要3步
+tableview cell 自动高度设置只需要3步
 
-1. >> 设置cell高度自适应：
+1.  设置cell高度自适应：
 // cell布局设置好之后调用此方法就可以实现高度自适应（注意：如果用高度自适应则不要再以cell的底边为参照去布局其子view）
 [cell setupAutoHeightWithBottomView:_view4 bottomMargin:10];
 
-2. >> 设置 tableview 数据源和代理
+2.  设置 tableview 数据源和代理
 
 - (NSInteger)tableView:(UITableView *)tableView numberOfRowsInSection:(NSInteger)section
 {
@@ -39,7 +39,7 @@ _view.sd_layout
 _view.sd_layout.leftSpaceToView(self.view, 10).topSpaceToView(self.view,80).heightIs(130).widthRatioToView(self.view, 0.4);
 
 
->> UILabel文字自适应：
+ UILabel文字自适应：
 // autoHeightRatio() 传0则根据文字自动计算高度（传大于0的值则根据此数值设置高度和宽度的比值）
 _label.sd_layout.autoHeightRatio(0);
 
