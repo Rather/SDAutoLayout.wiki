@@ -23,6 +23,10 @@ return _rowCount;
 // 2.2 根据模型取得cell高度
 return [self.tableView cellHeightForIndexPath:indexPath model:“model” keyPath:@"model属性名"];
 }
+
+
+
+
 *********** 普通view的自动布局 ***********
 摒弃复杂累赘的约束，利用运行时Runtime在合适的时机布局视图。
 
